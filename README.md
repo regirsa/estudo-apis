@@ -54,6 +54,16 @@ No Postman, selecione o método **GET**, use `http://127.0.0.1:8000/ferramentas`
   {"codigo": "LDIN-002", "localizacao": "AFIAÇÃO"}
 ]
 ```
+## Aula 2 — Buscar uma ferramenta pelo código
+
+A rota `GET /ferramentas/{codigo}` recebe o código da ferramenta pelo endereço.
+
+No Swagger (`/docs`), abra essa rota, clique em **Try it out** e teste:
+
+| Código | Resultado esperado |
+|---|---|
+| `LDIN-001` | `200 OK` com a ferramenta em `ESTOQUE`. |
+| `LDIN-999` | `404 Not Found` com a mensagem `Ferramenta não encontrada`. |
 
 ## Exercício
 
