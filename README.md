@@ -71,6 +71,6 @@ Edite o `main.py` e adicione uma ferramenta `LDIN-003` com localização `ESTOQU
 
 ## Próximas aulas
 
-1. Buscar uma ferramenta pelo código e retornar `404` quando ela não existir.
+
 2. Ler a lista de ferramentas de um banco SQLite de treino.
 3. Consumir uma API externa para obter coordenadas de um lugar.
